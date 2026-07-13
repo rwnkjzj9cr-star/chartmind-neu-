@@ -3,265 +3,747 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FellFrei™ – Selbstreinigende Tierhaarbürste | Nie wieder Tierhaare auf Sofa &amp; Kleidung</title>
-<meta name="description" content="Die selbstreinigende Tierhaarbürste entfernt Katzen- und Hundehaare von Sofa, Bett und Kleidung – ohne Strom, ohne Klebeband, wiederverwendbar. Versand aus Deutschland in 1–3 Werktagen.">
+<title>FellFrei™ – Die selbstreinigende Tierhaarbürste | Nie wieder Tierhaare</title>
+<meta name="description" content="FellFrei™ entfernt Katzen- und Hundehaare von Sofa, Bett & Kleidung in Sekunden – selbstreinigend, ohne Strom, tausendfach wiederverwendbar. Versand aus Deutschland in 1–3 Werktagen.">
+<meta property="og:title" content="FellFrei™ – Nie wieder Tierhaare auf Sofa & Kleidung">
+<meta property="og:description" content="Die selbstreinigende Tierhaarbürste. Ohne Strom. Ohne Folgekosten. Versand aus Deutschland.">
+<meta property="og:type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Product",
+  "name":"FellFrei™ Selbstreinigende Tierhaarbürste",
+  "description":"Entfernt Katzen- und Hundehaare von Sofa, Bett und Kleidung – selbstreinigend, ohne Strom, wiederverwendbar.",
+  "brand":{"@type":"Brand","name":"FellFrei"},
+  "offers":{"@type":"Offer","priceCurrency":"EUR","price":"19.99","availability":"https://schema.org/InStock"}
+}
+</script>
 <style>
   :root{
-    --primary:#0d7a6f;
-    --primary-dark:#0a5f57;
-    --accent:#f5a623;
-    --accent-dark:#d98e0f;
-    --bg:#fdfbf7;
+    --ink:#0c1f1c;
+    --ink-soft:#33504b;
+    --muted:#5d7370;
+    --cream:#faf7f0;
+    --cream-2:#f3eee2;
     --card:#ffffff;
-    --text:#1f2933;
-    --muted:#5f6b76;
-    --border:#e6e1d8;
-    --radius:16px;
+    --emerald:#0d5c52;
+    --emerald-deep:#083830;
+    --emerald-bright:#12907f;
+    --mint:#bfe8e0;
+    --amber:#f6a821;
+    --amber-deep:#e08c00;
+    --border:#e7e0d0;
+    --shadow-lg:0 30px 60px -18px rgba(8,56,48,.28);
+    --radius:20px;
+    --font-head:'Sora','Segoe UI',system-ui,sans-serif;
+    --font-body:'Inter','Segoe UI',system-ui,sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
-    font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    line-height:1.6;
+    font-family:var(--font-body);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
   }
-  img{max-width:100%}
-  a{color:var(--primary)}
-  .container{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3,h4{font-family:var(--font-head);line-height:1.15;letter-spacing:-.02em}
+  img,svg{max-width:100%;display:block}
+  a{color:var(--emerald)}
+  .container{max-width:1140px;margin:0 auto;padding:0 22px}
 
-  /* ---------- Top bar ---------- */
+  /* ============ reveal on scroll ============ */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+  /* ============ top bar ============ */
   .topbar{
-    background:var(--primary);
-    color:#fff;
-    text-align:center;
-    font-size:.9rem;
-    padding:8px 12px;
-    font-weight:600;
+    background:var(--emerald-deep);color:#dff3ee;
+    font-size:.82rem;font-weight:600;letter-spacing:.02em;
+    padding:9px 14px;text-align:center;
   }
-  /* ---------- Header ---------- */
+  .topbar b{color:var(--amber)}
+
+  /* ============ header ============ */
   header{
-    background:var(--card);
-    border-bottom:1px solid var(--border);
-    position:sticky;top:0;z-index:50;
+    position:sticky;top:0;z-index:90;
+    background:rgba(250,247,240,.82);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(231,224,208,.7);
   }
   .header-inner{
     display:flex;align-items:center;justify-content:space-between;
-    padding:14px 20px;max-width:1080px;margin:0 auto;
+    max-width:1140px;margin:0 auto;padding:14px 22px;
   }
-  .logo{font-size:1.4rem;font-weight:800;color:var(--primary);text-decoration:none}
-  .logo span{color:var(--accent)}
+  .logo{
+    font-family:var(--font-head);font-weight:800;font-size:1.35rem;
+    color:var(--emerald-deep);text-decoration:none;display:flex;align-items:center;gap:9px;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:11px;
+    background:linear-gradient(135deg,var(--emerald-bright),var(--emerald-deep));
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:1rem;box-shadow:0 4px 12px rgba(13,92,82,.35);
+  }
+  .logo em{color:var(--amber);font-style:normal}
+  nav{display:flex;align-items:center;gap:24px}
   nav a{
-    margin-left:18px;text-decoration:none;color:var(--text);
-    font-weight:600;font-size:.95rem;
+    text-decoration:none;color:var(--ink-soft);font-weight:600;font-size:.92rem;
+    transition:color .2s;
   }
-  nav a:hover{color:var(--primary)}
+  nav a:hover{color:var(--emerald)}
   .nav-cta{
-    background:var(--accent);color:#fff !important;
-    padding:8px 16px;border-radius:999px;
+    background:var(--ink);color:#fff !important;
+    padding:10px 20px;border-radius:999px;font-size:.88rem !important;
+    transition:transform .2s,box-shadow .2s;
   }
-  @media(max-width:640px){
-    nav a:not(.nav-cta){display:none}
-  }
+  .nav-cta:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(12,31,28,.25)}
+  @media(max-width:680px){nav a:not(.nav-cta){display:none}}
 
-  /* ---------- Hero ---------- */
+  /* ============ hero ============ */
   .hero{
-    display:grid;grid-template-columns:1.1fr 1fr;gap:40px;
-    align-items:center;padding:60px 20px;
-    max-width:1080px;margin:0 auto;
+    position:relative;
+    background:
+      radial-gradient(900px 480px at 85% -10%, rgba(18,144,127,.14), transparent 60%),
+      radial-gradient(700px 420px at -10% 30%, rgba(246,168,33,.12), transparent 55%),
+      var(--cream);
+    overflow:hidden;
   }
-  @media(max-width:820px){.hero{grid-template-columns:1fr;padding:40px 20px}}
-  .hero h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.2;margin-bottom:16px}
-  .hero h1 em{color:var(--primary);font-style:normal}
-  .hero p.sub{font-size:1.1rem;color:var(--muted);margin-bottom:24px}
-  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-  .badge{
-    background:#e8f4f2;color:var(--primary-dark);
-    padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+    max-width:1140px;margin:0 auto;padding:74px 22px 86px;
   }
-  .price-row{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
-  .price{font-size:2.2rem;font-weight:800;color:var(--text)}
-  .price-old{font-size:1.2rem;color:var(--muted);text-decoration:line-through}
-  .price-save{background:#fdecd2;color:var(--accent-dark);font-weight:700;padding:4px 10px;border-radius:8px;font-size:.9rem}
+  @media(max-width:880px){.hero-grid{grid-template-columns:1fr;padding:48px 22px 60px;gap:36px}}
+  .hero-grid>*{min-width:0}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--border);border-radius:999px;
+    padding:7px 16px;font-size:.8rem;font-weight:700;color:var(--emerald);
+    box-shadow:0 3px 10px rgba(8,56,48,.06);margin-bottom:22px;
+    text-transform:uppercase;letter-spacing:.08em;
+  }
+  .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(246,168,33,.5)}50%{box-shadow:0 0 0 7px rgba(246,168,33,0)}}
+  .hero h1{
+    font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800;color:var(--ink);
+    margin-bottom:20px;
+  }
+  .hero h1 .hl{
+    background:linear-gradient(120deg,var(--emerald-bright),var(--emerald));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero .sub{font-size:1.12rem;color:var(--muted);max-width:34rem;margin-bottom:28px}
+  .hero .sub b{color:var(--ink)}
+  .usp-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+  .usp{
+    display:inline-flex;align-items:center;gap:7px;
+    background:#fff;border:1px solid var(--border);border-radius:12px;
+    padding:9px 14px;font-size:.85rem;font-weight:600;color:var(--ink-soft);
+    box-shadow:0 2px 8px rgba(8,56,48,.05);
+  }
+  .usp svg{width:16px;height:16px;flex:none}
+  .price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin-bottom:22px}
+  .price{font-family:var(--font-head);font-size:2.4rem;font-weight:800}
+  .price-old{font-size:1.15rem;color:var(--muted);text-decoration:line-through}
+  .price-save{
+    background:linear-gradient(120deg,var(--amber),var(--amber-deep));color:#fff;
+    font-weight:800;font-size:.82rem;padding:5px 12px;border-radius:8px;
+    box-shadow:0 4px 12px rgba(224,140,0,.35);
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
   .btn{
-    display:inline-block;text-decoration:none;text-align:center;
-    background:var(--accent);color:#fff;font-weight:800;font-size:1.1rem;
-    padding:16px 36px;border-radius:999px;border:none;cursor:pointer;
-    box-shadow:0 6px 18px rgba(245,166,35,.35);
-    transition:transform .15s ease, box-shadow .15s ease;
+    display:inline-flex;align-items:center;gap:10px;justify-content:center;
+    text-decoration:none;font-family:var(--font-head);font-weight:700;font-size:1.05rem;
+    padding:17px 34px;border-radius:999px;border:none;cursor:pointer;
+    transition:transform .2s,box-shadow .2s;
   }
-  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(245,166,35,.45)}
-  .btn-secondary{
-    background:var(--primary);box-shadow:0 6px 18px rgba(13,122,111,.3);
+  .btn-primary{
+    background:linear-gradient(120deg,var(--amber),var(--amber-deep));color:#fff;
+    box-shadow:0 12px 26px -8px rgba(224,140,0,.55);
   }
-  .hero-note{font-size:.85rem;color:var(--muted);margin-top:12px}
-
-  .hero-visual{
-    background:linear-gradient(145deg,#0d7a6f,#12988a);
-    border-radius:24px;min-height:340px;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    color:#fff;text-align:center;padding:30px;
-    box-shadow:0 20px 40px rgba(13,122,111,.25);
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px -8px rgba(224,140,0,.65)}
+  .btn-ghost{
+    background:transparent;color:var(--ink);border:2px solid var(--ink);
+    padding:15px 30px;
   }
-  .hero-visual .emoji{font-size:5rem;line-height:1;margin-bottom:16px}
-  .hero-visual strong{font-size:1.3rem;display:block;margin-bottom:8px}
-  .hero-visual small{opacity:.85}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .hero-trust{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:.85rem;color:var(--muted)}
+  .hero-trust svg{width:18px;height:18px}
 
-  /* ---------- Sections ---------- */
-  section{padding:70px 0}
-  section.alt{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-  h2{font-size:clamp(1.5rem,3vw,2.1rem);text-align:center;margin-bottom:12px}
-  .section-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 44px}
+  /* product stage */
+  .stage{position:relative;display:flex;justify-content:center}
+  .stage-bg{
+    position:absolute;inset:6% 4%;
+    background:
+      radial-gradient(closest-side at 50% 42%, rgba(18,144,127,.20), transparent 75%),
+      linear-gradient(160deg,#0d5c52 0%,#083830 100%);
+    border-radius:34px;
+    box-shadow:var(--shadow-lg);
+  }
+  .stage-bg::after{
+    content:"";position:absolute;inset:0;border-radius:34px;
+    background:
+      radial-gradient(2px 2px at 20% 30%, rgba(255,255,255,.35), transparent),
+      radial-gradient(2px 2px at 75% 18%, rgba(255,255,255,.28), transparent),
+      radial-gradient(1.5px 1.5px at 60% 70%, rgba(255,255,255,.22), transparent),
+      radial-gradient(2px 2px at 35% 82%, rgba(255,255,255,.20), transparent);
+  }
+  .stage svg.product{position:relative;width:min(440px,92%);filter:drop-shadow(0 34px 30px rgba(3,26,22,.45));animation:float 5.5s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  .chip{
+    position:absolute;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+    border-radius:14px;padding:10px 15px;font-size:.8rem;font-weight:700;color:var(--ink);
+    box-shadow:0 10px 26px rgba(3,26,22,.25);display:flex;align-items:center;gap:8px;
+    animation:float 6s ease-in-out infinite;
+  }
+  .chip small{display:block;font-weight:500;color:var(--muted);font-size:.72rem;line-height:1.2}
+  .chip.c1{top:12%;left:0;animation-delay:.6s}
+  .chip.c2{bottom:14%;right:0;animation-delay:1.2s}
+  .chip.c3{bottom:4%;left:6%;animation-delay:.3s}
+  @media(max-width:880px){.chip.c3{display:none}}
 
+  /* ============ marquee ============ */
+  .marquee{
+    background:var(--ink);color:#e8dfc8;overflow:hidden;padding:14px 0;
+    font-family:var(--font-head);font-weight:600;font-size:.9rem;letter-spacing:.06em;
+  }
+  .marquee-track{display:flex;gap:48px;white-space:nowrap;animation:scroll 26s linear infinite;width:max-content}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  .marquee span{display:inline-flex;align-items:center;gap:12px}
+  .marquee .star{color:var(--amber)}
+
+  /* ============ sections ============ */
+  section{padding:88px 0}
+  @media(max-width:680px){section{padding:64px 0}}
+  .kicker{
+    display:block;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--amber-deep);margin-bottom:14px;
+  }
+  h2.title{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:800;text-align:center;margin-bottom:16px}
+  .section-sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 52px;font-size:1.02rem}
+
+  /* stats band */
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+    max-width:900px;margin:56px auto 0;position:relative;z-index:5;padding:0 22px;
+  }
+  @media(max-width:680px){.stats{grid-template-columns:1fr;margin-top:36px}}
+  .stat{
+    background:#fff;border:1px solid var(--border);border-radius:18px;
+    padding:22px 26px;text-align:center;box-shadow:0 14px 34px -14px rgba(8,56,48,.18);
+  }
+  .stat b{display:block;font-family:var(--font-head);font-size:1.7rem;font-weight:800;color:var(--emerald)}
+  .stat span{font-size:.86rem;color:var(--muted);font-weight:500}
+
+  /* feature cards */
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  @media(max-width:820px){.grid3{grid-template-columns:1fr}}
-  .card{
-    background:var(--card);border:1px solid var(--border);
-    border-radius:var(--radius);padding:28px;
+  @media(max-width:880px){.grid3{grid-template-columns:1fr}}
+  .fcard{
+    background:#fff;border:1px solid var(--border);border-radius:var(--radius);
+    padding:34px 30px;transition:transform .25s,box-shadow .25s;
   }
-  section.alt .card{background:var(--bg)}
-  .card .icon{font-size:2.2rem;margin-bottom:14px}
-  .card h3{margin-bottom:8px;font-size:1.1rem}
-  .card p{color:var(--muted);font-size:.95rem}
+  .fcard:hover{transform:translateY(-6px);box-shadow:0 22px 44px -16px rgba(8,56,48,.22)}
+  .fcard .ficon{
+    width:56px;height:56px;border-radius:16px;margin-bottom:20px;
+    background:linear-gradient(135deg,#e7f6f2,#d3ece5);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .fcard .ficon svg{width:28px;height:28px}
+  .fcard h3{font-size:1.12rem;margin-bottom:10px}
+  .fcard p{color:var(--muted);font-size:.94rem}
 
-  /* ---------- Steps ---------- */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step}
-  @media(max-width:820px){.steps{grid-template-columns:1fr}}
-  .step{position:relative;padding:28px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border)}
-  .step::before{
-    counter-increment:step;content:counter(step);
-    display:inline-flex;align-items:center;justify-content:center;
-    width:40px;height:40px;border-radius:50%;
-    background:var(--primary);color:#fff;font-weight:800;margin-bottom:14px;
+  /* before / after */
+  .ba-wrap{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:920px;margin:0 auto}
+  @media(max-width:760px){.ba-wrap{grid-template-columns:1fr}}
+  .ba-card{
+    border-radius:var(--radius);overflow:hidden;background:#fff;
+    border:1px solid var(--border);box-shadow:0 16px 40px -18px rgba(8,56,48,.2);
   }
-  .step h3{margin-bottom:8px;font-size:1.05rem}
-  .step p{color:var(--muted);font-size:.95rem}
+  .ba-card .label{
+    padding:14px 22px;font-family:var(--font-head);font-weight:700;font-size:.95rem;
+    display:flex;align-items:center;gap:10px;
+  }
+  .ba-card.before .label{background:#fdeeee;color:#a33}
+  .ba-card.after .label{background:#e7f6f2;color:var(--emerald)}
+  .ba-card svg{width:100%;height:auto}
 
-  /* ---------- Comparison ---------- */
-  .compare-wrap{overflow-x:auto}
-  table.compare{
-    width:100%;border-collapse:collapse;background:var(--card);
-    border-radius:var(--radius);overflow:hidden;min-width:520px;
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+  @media(max-width:880px){.steps{grid-template-columns:1fr}}
+  .step{
+    background:#fff;border:1px solid var(--border);border-radius:var(--radius);
+    padding:32px 28px;position:relative;
   }
-  .compare th,.compare td{padding:14px 18px;text-align:center;border-bottom:1px solid var(--border);font-size:.95rem}
-  .compare th{background:var(--primary);color:#fff;font-size:1rem}
-  .compare td:first-child{text-align:left;font-weight:600}
-  .compare .yes{color:var(--primary);font-weight:800}
+  .step .num{
+    counter-increment:s;
+    width:44px;height:44px;border-radius:50%;margin-bottom:18px;
+    background:linear-gradient(135deg,var(--emerald-bright),var(--emerald-deep));
+    color:#fff;font-family:var(--font-head);font-weight:800;font-size:1.05rem;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 18px rgba(13,92,82,.35);
+  }
+  .step .num::before{content:counter(s)}
+  .step h3{font-size:1.08rem;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.93rem}
+  .step .art{margin-top:20px;border-radius:14px;overflow:hidden;background:var(--cream-2)}
+  .step .art svg{width:100%;height:auto}
+
+  /* comparison */
+  .alt{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .compare-wrap{overflow-x:auto;border-radius:var(--radius);box-shadow:0 18px 44px -18px rgba(8,56,48,.18)}
+  table.compare{width:100%;border-collapse:collapse;background:#fff;min-width:560px;border-radius:var(--radius);overflow:hidden}
+  .compare th,.compare td{padding:16px 20px;text-align:center;border-bottom:1px solid var(--border);font-size:.95rem}
+  .compare thead th{background:var(--emerald-deep);color:#fff;font-family:var(--font-head);font-size:.95rem}
+  .compare thead th:nth-child(2){background:var(--emerald);position:relative}
+  .compare td:first-child{text-align:left;font-weight:600;color:var(--ink-soft)}
+  .compare td:nth-child(2){background:#f3faf8;font-weight:700}
+  .compare .yes{color:var(--emerald);font-weight:800}
   .compare .no{color:#c0392b;font-weight:800}
 
-  /* ---------- Offer box ---------- */
-  .offer{
-    background:linear-gradient(145deg,#0d7a6f,#12988a);
-    color:#fff;border-radius:24px;padding:48px 32px;text-align:center;
+  /* pricing bundles */
+  .bundles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:980px;margin:0 auto}
+  @media(max-width:880px){.bundles{grid-template-columns:1fr;max-width:440px}}
+  .bundle{
+    background:#fff;border:1px solid var(--border);border-radius:24px;
+    padding:34px 30px;text-align:center;position:relative;
+    transition:transform .25s,box-shadow .25s;
   }
-  .offer h2{color:#fff}
-  .offer p{opacity:.9;max-width:560px;margin:0 auto 28px}
-  .offer .price{color:#fff;font-size:2.6rem}
-  .offer .price-old{color:rgba(255,255,255,.7)}
-  .offer .price-row{justify-content:center}
-  .offer .guarantee{margin-top:20px;font-size:.9rem;opacity:.85}
+  .bundle:hover{transform:translateY(-6px);box-shadow:0 24px 50px -18px rgba(8,56,48,.25)}
+  .bundle.pop{
+    border:2px solid var(--emerald);
+    box-shadow:0 26px 54px -18px rgba(13,92,82,.35);
+    transform:scale(1.04);
+  }
+  .bundle.pop:hover{transform:scale(1.04) translateY(-6px)}
+  .pop-tag{
+    position:absolute;top:-15px;left:50%;transform:translateX(-50%);
+    background:linear-gradient(120deg,var(--emerald-bright),var(--emerald));color:#fff;
+    font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+    padding:6px 18px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 6px 16px rgba(13,92,82,.4);
+  }
+  .bundle h3{font-size:1.05rem;margin-bottom:4px}
+  .bundle .for{font-size:.85rem;color:var(--muted);margin-bottom:18px}
+  .bundle .bprice{font-family:var(--font-head);font-size:2.2rem;font-weight:800;color:var(--ink)}
+  .bundle .bold-old{font-size:.95rem;color:var(--muted);text-decoration:line-through;margin-left:8px}
+  .bundle .per{font-size:.8rem;color:var(--muted);margin-bottom:20px}
+  .bundle ul{list-style:none;text-align:left;margin:0 auto 24px;max-width:230px}
+  .bundle li{font-size:.88rem;color:var(--ink-soft);padding:6px 0;display:flex;gap:9px;align-items:flex-start}
+  .bundle li svg{width:16px;height:16px;flex:none;margin-top:3px}
+  .bundle .btn{width:100%;font-size:.98rem;padding:15px 20px}
+  .bundle.pop .btn{background:linear-gradient(120deg,var(--emerald-bright),var(--emerald));box-shadow:0 12px 26px -8px rgba(13,92,82,.5)}
 
-  /* ---------- FAQ ---------- */
+  /* guarantee */
+  .guarantee-band{
+    background:
+      radial-gradient(700px 300px at 15% 0%, rgba(18,144,127,.35), transparent 60%),
+      linear-gradient(150deg,var(--emerald-deep),#062a24);
+    border-radius:30px;color:#eaf6f2;
+    display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;
+    padding:52px 56px;max-width:980px;margin:0 auto;
+    box-shadow:var(--shadow-lg);
+  }
+  @media(max-width:760px){.guarantee-band{grid-template-columns:1fr;padding:40px 30px;text-align:center}}
+  .g-badge{width:120px;height:120px;margin:0 auto}
+  .guarantee-band h3{font-size:1.5rem;color:#fff;margin-bottom:10px}
+  .guarantee-band p{color:#b9d8d0;font-size:.98rem;max-width:36rem}
+
+  /* faq */
   details{
-    background:var(--card);border:1px solid var(--border);
-    border-radius:12px;padding:18px 22px;margin-bottom:12px;
+    background:#fff;border:1px solid var(--border);border-radius:16px;
+    padding:20px 26px;margin-bottom:14px;transition:box-shadow .2s;
   }
+  details[open]{box-shadow:0 12px 30px -14px rgba(8,56,48,.18)}
   details summary{
-    cursor:pointer;font-weight:700;font-size:1rem;
-    list-style:none;display:flex;justify-content:space-between;align-items:center;
+    cursor:pointer;font-family:var(--font-head);font-weight:700;font-size:1rem;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
   }
-  details summary::after{content:"+";font-size:1.4rem;color:var(--primary);font-weight:800}
-  details[open] summary::after{content:"–"}
-  details p{margin-top:12px;color:var(--muted);font-size:.95rem}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{
+    content:"+";font-size:1.5rem;color:var(--emerald);font-weight:700;flex:none;
+    transition:transform .25s;
+  }
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin-top:14px;color:var(--muted);font-size:.94rem}
 
-  /* ---------- Footer ---------- */
-  footer{background:#122023;color:#cfd8dc;padding:48px 0 32px;margin-top:70px}
-  footer .container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
-  @media(max-width:720px){footer .container{grid-template-columns:1fr}}
-  footer h4{color:#fff;margin-bottom:12px;font-size:1rem}
-  footer a{color:#9fd8d0;text-decoration:none;display:block;margin-bottom:8px;font-size:.92rem}
+  /* final cta */
+  .final{
+    background:
+      radial-gradient(800px 400px at 80% 0%, rgba(246,168,33,.16), transparent 60%),
+      var(--cream-2);
+    text-align:center;
+  }
+  .final .price-row{justify-content:center}
+
+  /* footer */
+  footer{background:#0a1614;color:#c3d4d0;padding:56px 0 36px}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px;max-width:1140px;margin:0 auto;padding:0 22px}
+  @media(max-width:720px){.foot-grid{grid-template-columns:1fr}}
+  footer h4{color:#fff;margin-bottom:14px;font-size:1rem}
+  footer a{color:#8fc9bf;text-decoration:none;display:block;margin-bottom:9px;font-size:.9rem}
   footer a:hover{text-decoration:underline}
-  footer p{font-size:.9rem;color:#90a4ae}
-  .footer-bottom{text-align:center;margin-top:36px;font-size:.8rem;color:#78909c}
+  footer p{font-size:.88rem;color:#7d9691}
+  .foot-bottom{text-align:center;margin-top:40px;font-size:.78rem;color:#5d7370}
 
-  /* ---------- Sticky mobile CTA ---------- */
+  /* sticky mobile cta */
   .sticky-cta{
-    position:fixed;bottom:0;left:0;right:0;z-index:60;
-    background:var(--card);border-top:1px solid var(--border);
-    padding:10px 16px;display:none;align-items:center;justify-content:space-between;gap:12px;
+    position:fixed;bottom:0;left:0;right:0;z-index:95;
+    background:rgba(255,255,255,.95);backdrop-filter:blur(10px);
+    border-top:1px solid var(--border);
+    padding:10px 18px;display:none;align-items:center;justify-content:space-between;gap:12px;
+    box-shadow:0 -8px 24px rgba(8,56,48,.12);
   }
-  .sticky-cta .p{font-weight:800;font-size:1.1rem}
-  .sticky-cta .btn{padding:12px 22px;font-size:1rem}
-  @media(max-width:640px){.sticky-cta{display:flex}}
+  .sticky-cta .p{font-family:var(--font-head);font-weight:800;font-size:1.15rem}
+  .sticky-cta .p s{color:var(--muted);font-size:.8rem;font-weight:500}
+  .sticky-cta .btn{padding:12px 24px;font-size:.95rem}
+  @media(max-width:680px){.sticky-cta{display:flex}}
 </style>
 </head>
 <body>
 
-<div class="topbar">🚚 Versand aus deutschem Lager · Lieferung in 1–3 Werktagen · 14 Tage Widerrufsrecht</div>
+<div class="topbar">🇩🇪 Versand aus deutschem Lager · <b>Lieferung in 1–3 Werktagen</b> · 14 Tage Widerrufsrecht</div>
 
 <header>
   <div class="header-inner">
-    <a class="logo" href="#">Fell<span>Frei</span>™</a>
+    <a class="logo" href="#"><span class="logo-mark">🐾</span>Fell<em>Frei</em>™</a>
     <nav>
       <a href="#vorteile">Vorteile</a>
+      <a href="#wirkung">Vorher / Nachher</a>
       <a href="#anwendung">Anwendung</a>
+      <a href="#preise">Angebote</a>
       <a href="#faq">FAQ</a>
-      <a class="nav-cta" href="#bestellen">Jetzt bestellen</a>
+      <a class="nav-cta" href="#preise">Jetzt bestellen</a>
     </nav>
   </div>
 </header>
 
 <!-- ================= HERO ================= -->
 <div class="hero">
-  <div>
-    <h1>Nie wieder Tierhaare auf <em>Sofa, Bett &amp; Kleidung</em></h1>
-    <p class="sub">
-      Die selbstreinigende FellFrei™-Bürste entfernt Katzen- und Hundehaare in Sekunden –
-      ohne Strom, ohne Klebeband, tausendfach wiederverwendbar.
-    </p>
-    <div class="badges">
-      <span class="badge">✔ Ohne Strom &amp; Batterien</span>
-      <span class="badge">✔ Selbstreinigend per Knopfdruck</span>
-      <span class="badge">✔ Wiederverwendbar &amp; nachhaltig</span>
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Neu · Ausgabe 2026</span>
+      <h1>Dein Zuhause.<br><span class="hl">Fellfrei</span> in Sekunden.</h1>
+      <p class="sub">
+        Die selbstreinigende FellFrei™-Bürste entfernt <b>Katzen- und Hundehaare</b> restlos von
+        Sofa, Bett, Autositz &amp; Kleidung – <b>ohne Strom, ohne Klebeband, ohne Folgekosten.</b>
+      </p>
+      <div class="usp-row">
+        <span class="usp">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Selbstreinigend per Klick
+        </span>
+        <span class="usp">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          1000-fach wiederverwendbar
+        </span>
+        <span class="usp">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Ohne Strom &amp; Batterien
+        </span>
+      </div>
+      <div class="price-row">
+        <span class="price">19,99&nbsp;€</span>
+        <span class="price-old">29,99&nbsp;€</span>
+        <span class="price-save">−33 % Einführungspreis</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#preise">🛒 Jetzt bestellen</a>
+        <a class="btn btn-ghost" href="#wirkung">Wirkung ansehen</a>
+      </div>
+      <div class="hero-trust">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l7 4v6c0 4.4-3 8.4-7 10-4-1.6-7-5.6-7-10V6l7-4z" stroke="#0d5c52" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#0d5c52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Sichere Bestellung · Sendungsverfolgung inklusive · Käuferschutz über PayPal
+      </div>
     </div>
-    <div class="price-row">
-      <span class="price">19,99&nbsp;€</span>
-      <span class="price-old">29,99&nbsp;€</span>
-      <span class="price-save">Du sparst 33&nbsp;%</span>
+
+    <!-- ===== product stage ===== -->
+    <div class="stage">
+      <div class="stage-bg"></div>
+
+      <!-- PRODUCT RENDER (SVG) -->
+      <svg class="product" viewBox="0 0 420 520" role="img" aria-label="FellFrei Tierhaarbürste – Produktabbildung">
+        <defs>
+          <linearGradient id="handle" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#0f6e62"/>
+            <stop offset=".45" stop-color="#149484"/>
+            <stop offset=".55" stop-color="#18a795"/>
+            <stop offset="1" stop-color="#0b4f46"/>
+          </linearGradient>
+          <linearGradient id="head" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#f2efe6"/>
+            <stop offset=".5" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#ddd8c9"/>
+          </linearGradient>
+          <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1cbfa9"/>
+            <stop offset="1" stop-color="#0d5c52"/>
+          </linearGradient>
+          <linearGradient id="bin" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#0a4038"/>
+            <stop offset=".5" stop-color="#0e5c50"/>
+            <stop offset="1" stop-color="#093630"/>
+          </linearGradient>
+          <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffc351"/>
+            <stop offset="1" stop-color="#e08c00"/>
+          </linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".35" r=".7">
+            <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+            <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <!-- ambient glow -->
+        <ellipse cx="210" cy="240" rx="200" ry="220" fill="url(#glow)"/>
+
+        <!-- === brush head (top) === -->
+        <g>
+          <!-- head shell -->
+          <rect x="70" y="46" width="280" height="118" rx="52" fill="url(#head)"/>
+          <rect x="70" y="46" width="280" height="118" rx="52" fill="none" stroke="#c9c2ae" stroke-width="1.5"/>
+          <!-- head top highlight -->
+          <rect x="92" y="58" width="236" height="26" rx="13" fill="#ffffff" opacity=".75"/>
+          <!-- silicone blade rows -->
+          <g>
+            <rect x="96" y="98" width="228" height="14" rx="7" fill="url(#blade)"/>
+            <rect x="96" y="120" width="228" height="14" rx="7" fill="url(#blade)" opacity=".92"/>
+            <rect x="96" y="142" width="228" height="10" rx="5" fill="url(#blade)" opacity=".8"/>
+          </g>
+          <!-- blade notches -->
+          <g fill="#083830" opacity=".35">
+            <rect x="116" y="98" width="4" height="14" rx="2"/><rect x="146" y="98" width="4" height="14" rx="2"/>
+            <rect x="176" y="98" width="4" height="14" rx="2"/><rect x="206" y="98" width="4" height="14" rx="2"/>
+            <rect x="236" y="98" width="4" height="14" rx="2"/><rect x="266" y="98" width="4" height="14" rx="2"/>
+            <rect x="296" y="98" width="4" height="14" rx="2"/>
+            <rect x="131" y="120" width="4" height="14" rx="2"/><rect x="161" y="120" width="4" height="14" rx="2"/>
+            <rect x="191" y="120" width="4" height="14" rx="2"/><rect x="221" y="120" width="4" height="14" rx="2"/>
+            <rect x="251" y="120" width="4" height="14" rx="2"/><rect x="281" y="120" width="4" height="14" rx="2"/>
+          </g>
+        </g>
+
+        <!-- === collection bin === -->
+        <g>
+          <path d="M100 164 h220 l-16 96 a24 24 0 0 1 -23.8 20 h-140.4 a24 24 0 0 1 -23.8 -20 z" fill="url(#bin)"/>
+          <!-- transparent window -->
+          <path d="M138 180 h144 l-9 62 a14 14 0 0 1 -13.8 11.6 h-98.4 a14 14 0 0 1 -13.8 -11.6 z" fill="#0f7263" opacity=".55"/>
+          <path d="M138 180 h144 l-9 62 a14 14 0 0 1 -13.8 11.6 h-98.4 a14 14 0 0 1 -13.8 -11.6 z" fill="none" stroke="#2fd4bd" stroke-width="1.6" opacity=".6"/>
+          <!-- collected hair inside -->
+          <g stroke="#cdbfa0" stroke-width="2" stroke-linecap="round" fill="none" opacity=".85">
+            <path d="M160 232 q10 -12 22 -4 q10 8 20 -2"/>
+            <path d="M196 240 q12 -10 24 -2 q8 6 18 -4"/>
+            <path d="M172 246 q8 -8 18 -3"/>
+          </g>
+          <!-- window shine -->
+          <path d="M150 184 l16 0 -8 60 -14 0 z" fill="#ffffff" opacity=".14"/>
+        </g>
+
+        <!-- === release button === -->
+        <g>
+          <circle cx="210" cy="196" r="20" fill="url(#btn)"/>
+          <circle cx="210" cy="196" r="20" fill="none" stroke="#b46f00" stroke-width="1.4" opacity=".5"/>
+          <circle cx="210" cy="190" r="12" fill="#ffffff" opacity=".22"/>
+          <path d="M203 196 h14 M210 189 v14" stroke="#7a4c00" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+        </g>
+
+        <!-- === handle === -->
+        <g>
+          <path d="M186 278 q-8 90 -4 158 a28 28 0 0 0 56 0 q4 -68 -4 -158 z" fill="url(#handle)"/>
+          <!-- handle shine -->
+          <path d="M196 288 q-5 80 -2 144 a10 10 0 0 0 8 0 q-2 -70 2 -144 z" fill="#ffffff" opacity=".22"/>
+          <!-- grip dots -->
+          <g fill="#062e28" opacity=".4">
+            <circle cx="210" cy="330" r="3.4"/><circle cx="210" cy="352" r="3.4"/>
+            <circle cx="210" cy="374" r="3.4"/><circle cx="210" cy="396" r="3.4"/>
+          </g>
+          <!-- neck connector -->
+          <path d="M178 258 h64 a10 10 0 0 1 10 10 v6 a10 10 0 0 1 -10 10 h-64 a10 10 0 0 1 -10 -10 v-6 a10 10 0 0 1 10 -10 z" fill="#0b4f46"/>
+          <!-- hang loop -->
+          <circle cx="210" cy="452" r="12" fill="none" stroke="#0b4f46" stroke-width="7"/>
+        </g>
+
+        <!-- === floating hairs being captured === -->
+        <g stroke="#e8dcc0" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".9">
+          <path d="M60 120 q14 -14 28 -2"><animateTransform attributeName="transform" type="translate" values="0 0; 26 18; 0 0" dur="6s" repeatCount="indefinite"/></path>
+          <path d="M352 90 q-12 -12 -26 -3"><animateTransform attributeName="transform" type="translate" values="0 0; -22 22; 0 0" dur="7s" repeatCount="indefinite"/></path>
+          <path d="M356 220 q-14 8 -24 -2"><animateTransform attributeName="transform" type="translate" values="0 0; -18 -14; 0 0" dur="5.5s" repeatCount="indefinite"/></path>
+        </g>
+
+        <!-- sparkles -->
+        <g fill="#ffe9b8">
+          <path d="M84 210 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" opacity=".9">
+            <animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/>
+          </path>
+          <path d="M330 300 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" opacity=".8">
+            <animate attributeName="opacity" values="1;.15;1" dur="3.2s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </svg>
+
+      <div class="chip c1">
+        ⚡ <div>Selbstreinigend<br><small>Ein Klick – Behälter leert sich</small></div>
+      </div>
+      <div class="chip c2">
+        🌱 <div>0 € Folgekosten<br><small>Ersetzt 100+ Fusselrollen</small></div>
+      </div>
+      <div class="chip c3">
+        🚚 <div>1–3 Werktage<br><small>Versand aus Deutschland</small></div>
+      </div>
     </div>
-    <a class="btn" href="#bestellen">🛒 Jetzt bestellen</a>
-    <p class="hero-note">Kostenloser Versand ab 2 Stück · Kauf auf Rechnung der Bestellbestätigung</p>
-  </div>
-  <div class="hero-visual">
-    <div class="emoji">🐾🧹</div>
-    <strong>FellFrei™ Tierhaarbürste</strong>
-    <small>Hier dein Produktfoto einfügen –<br>ein echtes Vorher/Nachher-Bild verkauft am besten.</small>
   </div>
 </div>
 
-<!-- ================= PROBLEM / VORTEILE ================= -->
-<section id="vorteile" class="alt">
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span><span class="star">✦</span> OHNE STROM</span>
+    <span><span class="star">✦</span> SELBSTREINIGEND</span>
+    <span><span class="star">✦</span> FÜR KATZEN &amp; HUNDE</span>
+    <span><span class="star">✦</span> VERSAND AUS DEUTSCHLAND</span>
+    <span><span class="star">✦</span> 14 TAGE WIDERRUFSRECHT</span>
+    <span><span class="star">✦</span> NACHHALTIG &amp; WIEDERVERWENDBAR</span>
+    <span><span class="star">✦</span> OHNE STROM</span>
+    <span><span class="star">✦</span> SELBSTREINIGEND</span>
+    <span><span class="star">✦</span> FÜR KATZEN &amp; HUNDE</span>
+    <span><span class="star">✦</span> VERSAND AUS DEUTSCHLAND</span>
+    <span><span class="star">✦</span> 14 TAGE WIDERRUFSRECHT</span>
+    <span><span class="star">✦</span> NACHHALTIG &amp; WIEDERVERWENDBAR</span>
+  </div>
+</div>
+
+<!-- ================= STATS ================= -->
+<div class="stats">
+  <div class="stat reveal"><b>30 Sek.</b><span>vom Fell-Chaos zum sauberen Sofa</span></div>
+  <div class="stat reveal d1"><b>100+</b><span>Fusselrollen ersetzt eine Bürste</span></div>
+  <div class="stat reveal d2"><b>1–3 Tage</b><span>Lieferzeit aus deutschem Lager</span></div>
+</div>
+
+<!-- ================= VORTEILE ================= -->
+<section id="vorteile">
   <div class="container">
-    <h2>Kommt dir das bekannt vor?</h2>
-    <p class="section-sub">
-      Fusselrollen sind nach einer Couch leer, Staubsauger schaffen tiefsitzende Haare nicht –
-      und die Haare kommen jeden Tag zurück.
+    <span class="kicker reveal">Warum FellFrei™</span>
+    <h2 class="title reveal">Schluss mit dem täglichen Kampf<br>gegen Tierhaare</h2>
+    <p class="section-sub reveal">
+      Fusselrollen sind nach einer Couch leer. Staubsauger erreichen tiefsitzende Haare nicht.
+      FellFrei™ löst beides – dauerhaft.
     </p>
     <div class="grid3">
-      <div class="card">
-        <div class="icon">🛋️</div>
-        <h3>Tiefsitzende Haare? Kein Problem.</h3>
-        <p>Die Silikon-Lamellen greifen auch fest verwobene Haare aus Stoff, Teppich und Autositzen – wo Fusselrollen aufgeben.</p>
+      <div class="fcard reveal">
+        <div class="ficon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 17c2.5-1.8 4.2-4.6 5-8M9 9c3.5 1 7 .6 10-2M6 21c4-1 7.5-3.5 9.5-7" stroke="#0d5c52" stroke-width="2" stroke-linecap="round"/><circle cx="17.5" cy="16.5" r="3.5" stroke="#e08c00" stroke-width="2"/><path d="M16.2 16.5l1 1 1.6-1.9" stroke="#e08c00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Greift, was andere übersehen</h3>
+        <p>Die präzisen Silikon-Lamellen heben auch tief verwobene Haare aus Stoff, Teppich und Autositzen – dort, wo Fusselrolle und Sauger längst aufgeben.</p>
       </div>
-      <div class="card">
-        <div class="icon">🔄</div>
+      <div class="fcard reveal d1">
+        <div class="ficon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 12a9 9 0 1 1-2.6-6.4" stroke="#0d5c52" stroke-width="2" stroke-linecap="round"/><path d="M21 3v5h-5" stroke="#0d5c52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="#e08c00"/></svg>
+        </div>
         <h3>Selbstreinigend per Knopfdruck</h3>
-        <p>Ein Klick – und alle gesammelten Haare fallen in den integrierten Auffangbehälter. Einfach über dem Mülleimer entleeren.</p>
+        <p>Ein Klick auf die Taste – alle gesammelten Haare wandern in den integrierten Auffangbehälter. Über dem Mülleimer entleeren, fertig.</p>
       </div>
-      <div class="card">
-        <div class="icon">🌱</div>
-        <h3>Nie wieder Nachkaufen</h3>
-        <p>Kein Klebeband, keine Ersatzrollen, kein Müll. Eine Bürste ersetzt hunderte Fusselrollen – gut für Geldbeutel und Umwelt.</p>
+      <div class="fcard reveal d2">
+        <div class="ficon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21c-5 -2.2 -8 -6 -8 -10V6l8 -3.5L20 6v5c0 4 -3 7.8 -8 10z" stroke="#0d5c52" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 11.5c1.5 -2.5 5.5 -2.5 7 0c-1.5 2.5 -5.5 2.5 -7 0z" fill="#e08c00"/></svg>
+        </div>
+        <h3>Einmal kaufen. Für immer nutzen.</h3>
+        <p>Kein Klebeband, keine Ersatzrollen, kein Strom. Eine FellFrei™ ersetzt über 100 Fusselrollen – gut für deinen Geldbeutel und die Umwelt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VORHER / NACHHER ================= -->
+<section id="wirkung" class="alt">
+  <div class="container">
+    <span class="kicker reveal">Die Wirkung</span>
+    <h2 class="title reveal">Vorher. Nachher. Wow.</h2>
+    <p class="section-sub reveal">Ein Durchgang mit FellFrei™ – und dein Sofa sieht aus wie am ersten Tag.</p>
+    <div class="ba-wrap">
+      <div class="ba-card before reveal">
+        <div class="label">✕ &nbsp;Vorher – voller Tierhaare</div>
+        <svg viewBox="0 0 460 300" role="img" aria-label="Sofa voller Tierhaare">
+          <defs>
+            <linearGradient id="sofa1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8fb5c9"/><stop offset="1" stop-color="#6e97ad"/>
+            </linearGradient>
+          </defs>
+          <rect width="460" height="300" fill="#f3ede1"/>
+          <!-- wall deco -->
+          <rect x="30" y="28" width="70" height="90" rx="6" fill="#e2d8c2"/>
+          <rect x="38" y="36" width="54" height="74" rx="3" fill="#d3c5a6"/>
+          <!-- sofa -->
+          <rect x="70" y="120" width="320" height="120" rx="22" fill="url(#sofa1)"/>
+          <rect x="70" y="96" width="320" height="70" rx="22" fill="#7ea6bb"/>
+          <rect x="52" y="120" width="42" height="120" rx="18" fill="#6a92a8"/>
+          <rect x="366" y="120" width="42" height="120" rx="18" fill="#6a92a8"/>
+          <rect x="70" y="238" width="320" height="14" rx="7" fill="#5d8299"/>
+          <!-- cushion seams -->
+          <path d="M230 96 v70" stroke="#6a92a8" stroke-width="3"/>
+          <!-- LOTS of hair -->
+          <g stroke="#efe6d0" stroke-width="2.4" stroke-linecap="round" fill="none">
+            <path d="M110 140 q10 -12 22 -4"/><path d="M150 128 q12 -10 22 0"/>
+            <path d="M195 145 q10 -14 24 -6"/><path d="M250 130 q14 -10 24 -1"/>
+            <path d="M300 142 q10 -12 22 -4"/><path d="M340 126 q12 -10 20 0"/>
+            <path d="M120 175 q14 -12 26 -3"/><path d="M170 185 q10 -12 24 -5"/>
+            <path d="M225 172 q12 -12 26 -4"/><path d="M280 185 q12 -12 24 -3"/>
+            <path d="M330 172 q12 -12 24 -4"/><path d="M115 210 q12 -10 24 -2"/>
+            <path d="M180 215 q10 -12 24 -4"/><path d="M245 210 q12 -12 24 -3"/>
+            <path d="M305 214 q12 -10 22 -2"/><path d="M350 205 q10 -10 20 -2"/>
+          </g>
+          <g stroke="#d9cba8" stroke-width="2" stroke-linecap="round" fill="none" opacity=".8">
+            <path d="M135 155 q8 -8 18 -3"/><path d="M210 158 q10 -8 18 -2"/>
+            <path d="M285 158 q8 -10 18 -3"/><path d="M345 155 q8 -8 16 -2"/>
+            <path d="M150 228 q8 -8 18 -2"/><path d="M270 228 q10 -8 18 -2"/>
+          </g>
+          <!-- floor hairs -->
+          <g stroke="#cbbd9c" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7">
+            <path d="M120 268 q10 -8 20 -2"/><path d="M250 272 q10 -8 20 -2"/><path d="M350 268 q10 -8 18 -2"/>
+          </g>
+        </svg>
+      </div>
+      <div class="ba-card after reveal d1">
+        <div class="label">✓ &nbsp;Nachher – mit FellFrei™</div>
+        <svg viewBox="0 0 460 300" role="img" aria-label="Sauberes Sofa nach FellFrei">
+          <defs>
+            <linearGradient id="sofa2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#9dc3d6"/><stop offset="1" stop-color="#7ba7bd"/>
+            </linearGradient>
+          </defs>
+          <rect width="460" height="300" fill="#f6f1e6"/>
+          <rect x="30" y="28" width="70" height="90" rx="6" fill="#e2d8c2"/>
+          <rect x="38" y="36" width="54" height="74" rx="3" fill="#d3c5a6"/>
+          <!-- clean sofa -->
+          <rect x="70" y="120" width="320" height="120" rx="22" fill="url(#sofa2)"/>
+          <rect x="70" y="96" width="320" height="70" rx="22" fill="#8cb4c9"/>
+          <rect x="52" y="120" width="42" height="120" rx="18" fill="#78a0b6"/>
+          <rect x="366" y="120" width="42" height="120" rx="18" fill="#78a0b6"/>
+          <rect x="70" y="238" width="320" height="14" rx="7" fill="#6b90a7"/>
+          <path d="M230 96 v70" stroke="#78a0b6" stroke-width="3"/>
+          <!-- shine sweep -->
+          <path d="M150 100 l30 0 -40 140 -30 0 z" fill="#ffffff" opacity=".18"/>
+          <path d="M200 100 l14 0 -40 140 -14 0 z" fill="#ffffff" opacity=".12"/>
+          <!-- sparkles -->
+          <g fill="#f6a821">
+            <path d="M130 135 l3.5 9 9 3.5 -9 3.5 -3.5 9 -3.5 -9 -9 -3.5 9 -3.5 z"/>
+            <path d="M330 200 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 z" opacity=".85"/>
+            <path d="M280 130 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5 z" opacity=".7"/>
+          </g>
+          <!-- happy cat -->
+          <g>
+            <ellipse cx="230" cy="212" rx="46" ry="26" fill="#3d3d3d"/>
+            <circle cx="196" cy="192" r="22" fill="#3d3d3d"/>
+            <path d="M182 176 l-4 -14 12 8 z" fill="#3d3d3d"/>
+            <path d="M206 174 l6 -13 4 14 z" fill="#3d3d3d"/>
+            <path d="M186 192 q3 3 6 0 M200 192 q3 3 6 0" stroke="#f6a821" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M193 199 q4 4 9 0" stroke="#c9c1b0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+            <path d="M272 214 q16 -6 12 -22" stroke="#3d3d3d" stroke-width="9" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
       </div>
     </div>
   </div>
@@ -270,20 +752,76 @@
 <!-- ================= ANWENDUNG ================= -->
 <section id="anwendung">
   <div class="container">
-    <h2>So einfach geht's</h2>
-    <p class="section-sub">Keine Anleitung nötig – in 30 Sekunden ist dein Sofa wieder fellfrei.</p>
+    <span class="kicker reveal">So funktioniert's</span>
+    <h2 class="title reveal">Drei Schritte. Dreißig Sekunden.</h2>
+    <p class="section-sub reveal">Keine Anleitung nötig – FellFrei™ ist ab der ersten Sekunde intuitiv.</p>
     <div class="steps">
-      <div class="step">
+      <div class="step reveal">
+        <div class="num"></div>
         <h3>Bürsten</h3>
-        <p>Mit kurzen Zügen über Sofa, Decke, Kleidung oder Autositz fahren. Die Lamellen sammeln die Haare sofort ein.</p>
+        <p>Mit kurzen Zügen über Sofa, Decke oder Kleidung fahren – die Lamellen greifen jedes Haar.</p>
+        <div class="art">
+          <svg viewBox="0 0 300 150">
+            <rect width="300" height="150" fill="#f3eee2"/>
+            <rect x="30" y="82" width="240" height="46" rx="14" fill="#8fb5c9"/>
+            <g stroke="#efe6d0" stroke-width="2" stroke-linecap="round" fill="none">
+              <path d="M60 98 q8 -8 16 -2"/><path d="M110 106 q8 -8 16 -2"/><path d="M170 98 q8 -8 16 -2"/><path d="M225 104 q8 -8 16 -2"/>
+            </g>
+            <g>
+              <rect x="120" y="26" width="88" height="26" rx="12" fill="#ffffff" stroke="#c9c2ae"/>
+              <rect x="128" y="44" width="72" height="9" rx="4.5" fill="#12907f"/>
+              <rect x="152" y="6" width="22" height="26" rx="9" fill="#0d5c52"/>
+              <path d="M118 66 q24 10 50 4" stroke="#e08c00" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-dasharray="2 6"/>
+              <animateTransform attributeName="transform" type="translate" values="-28 0; 30 6; -28 0" dur="3.4s" repeatCount="indefinite"/>
+            </g>
+          </svg>
+        </div>
       </div>
-      <div class="step">
+      <div class="step reveal d1">
+        <div class="num"></div>
         <h3>Knopf drücken</h3>
-        <p>Die Selbstreinigungs-Taste drücken – alle Haare wandern automatisch in den Auffangbehälter.</p>
+        <p>Die Selbstreinigungs-Taste drücken – alle Haare wandern automatisch in den Behälter.</p>
+        <div class="art">
+          <svg viewBox="0 0 300 150">
+            <rect width="300" height="150" fill="#f3eee2"/>
+            <rect x="96" y="18" width="108" height="34" rx="15" fill="#ffffff" stroke="#c9c2ae"/>
+            <path d="M112 52 h76 l-8 46 a12 12 0 0 1 -12 10 h-36 a12 12 0 0 1 -12 -10 z" fill="#0d5c52"/>
+            <path d="M126 60 h48 l-5 30 a8 8 0 0 1 -8 6.6 h-22 a8 8 0 0 1 -8 -6.6 z" fill="#12907f" opacity=".7"/>
+            <circle cx="150" cy="66" r="12" fill="#f6a821">
+              <animate attributeName="r" values="12;10;12" dur="1.6s" repeatCount="indefinite"/>
+            </circle>
+            <g stroke="#e8dcc0" stroke-width="2" stroke-linecap="round" fill="none">
+              <path d="M138 86 q6 -6 12 -2"><animateTransform attributeName="transform" type="translate" values="0 -18; 0 6; 0 -18" dur="2s" repeatCount="indefinite"/></path>
+              <path d="M152 90 q6 -6 12 -2"><animateTransform attributeName="transform" type="translate" values="0 -24; 0 4; 0 -24" dur="2.4s" repeatCount="indefinite"/></path>
+            </g>
+            <path d="M210 40 a10 10 0 0 1 10 10" stroke="#e08c00" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path d="M216 30 a20 20 0 0 1 20 20" stroke="#e08c00" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".6"/>
+          </svg>
+        </div>
       </div>
-      <div class="step">
+      <div class="step reveal d2">
+        <div class="num"></div>
         <h3>Entleeren</h3>
-        <p>Behälter über dem Mülleimer öffnen, fertig. Die Bürste ist sofort wieder einsatzbereit.</p>
+        <p>Behälter über dem Mülleimer öffnen – fertig. Sofort wieder einsatzbereit.</p>
+        <div class="art">
+          <svg viewBox="0 0 300 150">
+            <rect width="300" height="150" fill="#f3eee2"/>
+            <!-- bin -->
+            <path d="M120 92 h60 l-6 44 h-48 z" fill="#9aa5a3"/>
+            <rect x="112" y="84" width="76" height="10" rx="5" fill="#7f8b89"/>
+            <!-- brush tilted -->
+            <g transform="rotate(-28 150 40)">
+              <rect x="118" y="26" width="70" height="22" rx="10" fill="#ffffff" stroke="#c9c2ae"/>
+              <path d="M128 48 h50 l-5 26 a9 9 0 0 1 -9 7 h-22 a9 9 0 0 1 -9 -7 z" fill="#0d5c52"/>
+            </g>
+            <!-- falling hairs -->
+            <g stroke="#cdbfa0" stroke-width="2.2" stroke-linecap="round" fill="none">
+              <path d="M146 64 q6 -6 12 -2"><animateTransform attributeName="transform" type="translate" values="0 0; 4 40; 0 0" dur="2.2s" repeatCount="indefinite"/></path>
+              <path d="M158 60 q6 -6 12 -2"><animateTransform attributeName="transform" type="translate" values="0 0; -2 46; 0 0" dur="2.7s" repeatCount="indefinite"/></path>
+            </g>
+            <path d="M226 96 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z" fill="#f6a821"/>
+          </svg>
+        </div>
       </div>
     </div>
   </div>
@@ -292,110 +830,155 @@
 <!-- ================= VERGLEICH ================= -->
 <section class="alt">
   <div class="container">
-    <h2>FellFrei™ im Vergleich</h2>
-    <p class="section-sub">Warum tausende Tierhalter umsteigen.</p>
-    <div class="compare-wrap">
+    <span class="kicker reveal">Der ehrliche Vergleich</span>
+    <h2 class="title reveal">FellFrei™ gegen den Rest</h2>
+    <p class="section-sub reveal">Warum immer mehr Tierhalter in Deutschland umsteigen.</p>
+    <div class="compare-wrap reveal">
       <table class="compare">
-        <tr>
-          <th></th>
-          <th>FellFrei™</th>
-          <th>Fusselrolle</th>
-          <th>Staubsauger</th>
-        </tr>
-        <tr>
-          <td>Entfernt tiefsitzende Haare</td>
-          <td class="yes">✔</td>
-          <td class="no">✘</td>
-          <td class="no">✘</td>
-        </tr>
-        <tr>
-          <td>Wiederverwendbar</td>
-          <td class="yes">✔</td>
-          <td class="no">✘</td>
-          <td class="yes">✔</td>
-        </tr>
-        <tr>
-          <td>Folgekosten</td>
-          <td class="yes">Keine</td>
-          <td class="no">Ersatzrollen</td>
-          <td class="no">Strom/Beutel</td>
-        </tr>
-        <tr>
-          <td>Leise &amp; ohne Strom</td>
-          <td class="yes">✔</td>
-          <td class="yes">✔</td>
-          <td class="no">✘</td>
-        </tr>
-        <tr>
-          <td>Für Kleidung geeignet</td>
-          <td class="yes">✔</td>
-          <td class="yes">✔</td>
-          <td class="no">✘</td>
-        </tr>
+        <thead>
+          <tr><th></th><th>FellFrei™</th><th>Fusselrolle</th><th>Staubsauger</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Entfernt tiefsitzende Haare</td><td class="yes">✔</td><td class="no">✘</td><td class="no">✘</td></tr>
+          <tr><td>Selbstreinigend</td><td class="yes">✔</td><td class="no">✘</td><td class="no">✘</td></tr>
+          <tr><td>Folgekosten</td><td class="yes">0&nbsp;€</td><td class="no">Ersatzrollen</td><td class="no">Strom &amp; Beutel</td></tr>
+          <tr><td>Leise &amp; tierfreundlich</td><td class="yes">✔</td><td class="yes">✔</td><td class="no">✘</td></tr>
+          <tr><td>Für Kleidung geeignet</td><td class="yes">✔</td><td class="yes">✔</td><td class="no">✘</td></tr>
+          <tr><td>Nachhaltig / kein Müll</td><td class="yes">✔</td><td class="no">✘</td><td class="yes">✔</td></tr>
+        </tbody>
       </table>
     </div>
   </div>
 </section>
 
-<!-- ================= ANGEBOT / BESTELLEN ================= -->
-<section id="bestellen">
+<!-- ================= PREISE / BUNDLES ================= -->
+<section id="preise">
   <div class="container">
-    <div class="offer">
-      <h2>Hol dir deine FellFrei™-Bürste</h2>
-      <p>Versand aus deutschem Lager in 1–3 Werktagen. 14 Tage Widerrufsrecht – ohne Wenn und Aber.</p>
-      <div class="price-row">
-        <span class="price">19,99&nbsp;€</span>
-        <span class="price-old">29,99&nbsp;€</span>
+    <span class="kicker reveal">Einführungsangebot 2026</span>
+    <h2 class="title reveal">Wähle dein Paket</h2>
+    <p class="section-sub reveal">Kostenloser Versand ab 2 Bürsten. Alle Pakete mit 14 Tagen Widerrufsrecht.</p>
+    <div class="bundles">
+      <div class="bundle reveal">
+        <h3>Starter</h3>
+        <p class="for">1× FellFrei™ Bürste</p>
+        <div><span class="bprice">19,99&nbsp;€</span><span class="bold-old">29,99&nbsp;€</span></div>
+        <p class="per">+ 3,99 € Versand</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>1× Selbstreinigende Bürste</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Versand in 1–3 Werktagen</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sendungsverfolgung</li>
+        </ul>
+        <a class="btn btn-primary order-btn" data-paket="Starter (1x) – 19,99 €" href="#">Auswählen</a>
       </div>
-      <!--
-        ▼▼▼ WICHTIG / ملاحظة مهمة ▼▼▼
-        Ersetze den Link unten durch deinen echten Bestell-Link:
-        - PayPal.me-Link (z. B. https://paypal.me/DEINNAME/19.99), ODER
-        - WhatsApp-Bestellung (Nummer unten eintragen), ODER
-        - später: dein Shopify-/TikTok-Shop-Checkout.
-      -->
-      <a class="btn" href="https://wa.me/49XXXXXXXXXXX?text=Hallo!%20Ich%20m%C3%B6chte%20die%20FellFrei%E2%84%A2%20B%C3%BCrste%20f%C3%BCr%2019%2C99%20%E2%82%AC%20bestellen.">
-        🛒 Per WhatsApp bestellen
-      </a>
-      <p class="guarantee">🔒 Sichere Bezahlung · 📦 Sendungsverfolgung inklusive · ↩️ 14 Tage Rückgaberecht</p>
+
+      <div class="bundle pop reveal d1">
+        <span class="pop-tag">⭐ Beliebtestes Paket</span>
+        <h3>Duo</h3>
+        <p class="for">2× FellFrei™ – für Zuhause &amp; Auto</p>
+        <div><span class="bprice">34,99&nbsp;€</span><span class="bold-old">59,98&nbsp;€</span></div>
+        <p class="per">Kostenloser Versand · nur 17,50 € pro Stück</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>2× Selbstreinigende Bürste</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Gratis-Versand</b> in 1–3 Werktagen</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Du sparst 24,99 €</li>
+        </ul>
+        <a class="btn btn-primary order-btn" data-paket="Duo (2x) – 34,99 €" href="#">Auswählen</a>
+      </div>
+
+      <div class="bundle reveal d2">
+        <h3>Familie</h3>
+        <p class="for">3× FellFrei™ – auch zum Verschenken</p>
+        <div><span class="bprice">44,99&nbsp;€</span><span class="bold-old">89,97&nbsp;€</span></div>
+        <p class="per">Kostenloser Versand · nur 15,00 € pro Stück</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>3× Selbstreinigende Bürste</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Gratis-Versand</b> in 1–3 Werktagen</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#0d5c52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Du sparst 44,98 €</li>
+        </ul>
+        <a class="btn btn-primary order-btn" data-paket="Familie (3x) – 44,99 €" href="#">Auswählen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GARANTIE ================= -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="guarantee-band reveal">
+      <svg class="g-badge" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="54" fill="none" stroke="#f6a821" stroke-width="3" stroke-dasharray="6 5"/>
+        <circle cx="60" cy="60" r="44" fill="#f6a821"/>
+        <path d="M60 30l9 6 11 0 3.5 10.5 9 6.5-3.5 10.5 3.5 10.5-9 6.5-3.5 10.5-11 0-9 6-9-6-11 0-3.5-10.5-9-6.5 3.5-10.5-3.5-10.5 9-6.5 3.5-10.5 11 0z" fill="#e08c00" opacity=".35"/>
+        <text x="60" y="54" text-anchor="middle" font-family="Sora,sans-serif" font-size="22" font-weight="800" fill="#0a1614">14</text>
+        <text x="60" y="72" text-anchor="middle" font-family="Sora,sans-serif" font-size="10" font-weight="700" fill="#0a1614">TAGE</text>
+        <text x="60" y="84" text-anchor="middle" font-family="Sora,sans-serif" font-size="7.5" font-weight="600" fill="#0a1614">WIDERRUFSRECHT</text>
+      </svg>
+      <div>
+        <h3>Risikofrei bestellen – ohne Wenn und Aber</h3>
+        <p>
+          Teste FellFrei™ in deinem Zuhause. Wenn du nicht begeistert bist, nutzt du einfach dein
+          gesetzliches 14-tägiges Widerrufsrecht und erhältst dein Geld zurück.
+          Dazu: Käuferschutz über PayPal bei jeder Bestellung.
+        </p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ================= FAQ ================= -->
 <section id="faq" class="alt">
-  <div class="container" style="max-width:760px">
-    <h2>Häufige Fragen</h2>
-    <p class="section-sub">Alles, was du vor deiner Bestellung wissen möchtest.</p>
-    <details>
+  <div class="container" style="max-width:780px">
+    <span class="kicker reveal">Noch Fragen?</span>
+    <h2 class="title reveal">Häufige Fragen</h2>
+    <p class="section-sub reveal">Alles, was du vor deiner Bestellung wissen möchtest.</p>
+    <details class="reveal">
       <summary>Wie lange dauert der Versand?</summary>
-      <p>Wir versenden aus einem Lager in Deutschland. Die Lieferung dauert in der Regel 1–3 Werktage. Du erhältst eine Sendungsnummer per E-Mail.</p>
+      <p>Wir versenden aus einem Lager in Deutschland. Die Lieferung dauert in der Regel 1–3 Werktage. Du erhältst deine Sendungsnummer per E-Mail oder WhatsApp.</p>
     </details>
-    <details>
+    <details class="reveal">
       <summary>Funktioniert die Bürste bei allen Tierhaaren?</summary>
-      <p>Ja – sie wurde für Katzen- und Hundehaare entwickelt und funktioniert auf Sofas, Decken, Teppichen, Autositzen und Kleidung. Bei sehr kurzen Haaren einfach mit etwas mehr Druck bürsten.</p>
+      <p>Ja – FellFrei™ wurde für Katzen- und Hundehaare entwickelt und funktioniert auf Sofas, Decken, Teppichen, Autositzen und Kleidung. Bei sehr kurzen Haaren einfach mit etwas mehr Druck bürsten.</p>
     </details>
-    <details>
-      <summary>Kann ich den Kauf widerrufen?</summary>
-      <p>Ja. Du hast ein gesetzliches 14-tägiges Widerrufsrecht ab Erhalt der Ware. Details findest du in unserer <a href="rechtliches.html#widerruf">Widerrufsbelehrung</a>.</p>
-    </details>
-    <details>
+    <details class="reveal">
       <summary>Wie bezahle ich?</summary>
-      <p>Aktuell bieten wir Bestellung per WhatsApp mit Zahlung über PayPal an. Weitere Zahlungsarten folgen in Kürze.</p>
+      <p>Aktuell bestellst du bequem per WhatsApp und bezahlst sicher über PayPal (inkl. Käuferschutz). Weitere Zahlungsarten folgen in Kürze.</p>
     </details>
-    <details>
-      <summary>Muss die Bürste gereinigt oder gewartet werden?</summary>
-      <p>Nein. Dank Selbstreinigungs-Funktion entleerst du nur den Auffangbehälter. Bei Bedarf kannst du die Lamellen mit Wasser abspülen.</p>
+    <details class="reveal">
+      <summary>Kann ich den Kauf widerrufen?</summary>
+      <p>Ja. Du hast ein gesetzliches 14-tägiges Widerrufsrecht ab Erhalt der Ware. Alle Details findest du in unserer <a href="rechtliches.html#widerruf">Widerrufsbelehrung</a>.</p>
     </details>
+    <details class="reveal">
+      <summary>Muss die Bürste gewartet werden?</summary>
+      <p>Nein. Dank Selbstreinigungs-Funktion entleerst du nur den Auffangbehälter. Bei Bedarf kannst du die Lamellen kurz mit Wasser abspülen.</p>
+    </details>
+    <details class="reveal">
+      <summary>Ist die Bürste für empfindliche Stoffe geeignet?</summary>
+      <p>Ja. Die weichen Silikon-Lamellen sind schonend zu Polstern, Wolle und feinen Textilien – ohne Fusseln zu ziehen oder Fasern zu beschädigen.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+  <div class="container">
+    <span class="kicker reveal">Bereit für ein fellfreies Zuhause?</span>
+    <h2 class="title reveal">Hol dir FellFrei™ zum Einführungspreis</h2>
+    <div class="price-row reveal d1">
+      <span class="price">ab 19,99&nbsp;€</span>
+      <span class="price-old">29,99&nbsp;€</span>
+      <span class="price-save">−33 %</span>
+    </div>
+    <p class="section-sub reveal d1" style="margin-bottom:32px">Versand aus Deutschland · 14 Tage Widerrufsrecht · PayPal-Käuferschutz</p>
+    <a class="btn btn-primary reveal d2" href="#preise" style="font-size:1.15rem;padding:19px 46px">🛒 Paket auswählen</a>
   </div>
 </section>
 
 <!-- ================= FOOTER ================= -->
 <footer>
-  <div class="container">
+  <div class="foot-grid">
     <div>
-      <h4>FellFrei™</h4>
-      <p>Dein Zuhause, fellfrei. Wir liefern durchdachte Produkte für Tierhalter – schnell, nachhaltig und fair.</p>
+      <a class="logo" href="#" style="color:#fff;margin-bottom:14px"><span class="logo-mark">🐾</span>Fell<em>Frei</em>™</a>
+      <p style="margin-top:12px">Dein Zuhause, fellfrei. Durchdachte Produkte für Tierhalter – schnell geliefert, nachhaltig gedacht, fair gemacht. 🇩🇪</p>
     </div>
     <div>
       <h4>Rechtliches</h4>
@@ -405,20 +988,46 @@
       <a href="rechtliches.html#agb">AGB</a>
     </div>
     <div>
-      <h4>Kontakt</h4>
+      <h4>Kontakt &amp; Hilfe</h4>
       <a href="mailto:info@DEINE-DOMAIN.de">info@DEINE-DOMAIN.de</a>
-      <a href="#bestellen">Bestellung</a>
+      <a href="#preise">Bestellung</a>
       <a href="#faq">FAQ</a>
     </div>
   </div>
-  <div class="footer-bottom">© 2026 FellFrei™ · Alle Preise inkl. MwSt. (Kleinunternehmerregelung: ggf. ohne MwSt.-Ausweis gem. §19 UStG)</div>
+  <div class="foot-bottom">
+    © 2026 FellFrei™ · Alle Preise sind Endpreise. Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer ausgewiesen.
+  </div>
 </footer>
 
 <!-- Sticky mobile CTA -->
 <div class="sticky-cta">
-  <span class="p">19,99&nbsp;€ <s style="color:var(--muted);font-size:.85rem">29,99&nbsp;€</s></span>
-  <a class="btn" href="#bestellen">Jetzt bestellen</a>
+  <span class="p">19,99&nbsp;€ <s>29,99&nbsp;€</s></span>
+  <a class="btn btn-primary" href="#preise">Jetzt bestellen</a>
 </div>
+
+<script>
+  /* ===== CONFIG – ‼️ HIER DEINE DATEN EINTRAGEN / ضع بياناتك هنا ===== */
+  const WHATSAPP_NUMMER = "49XXXXXXXXXXX"; // Deine Nummer, internationales Format ohne "+"
+
+  /* Bestell-Buttons: öffnen WhatsApp mit vorausgefüllter Nachricht */
+  document.querySelectorAll(".order-btn").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.preventDefault();
+      const paket = btn.dataset.paket || "FellFrei™ Bürste";
+      const text = encodeURIComponent(
+        "Hallo! 👋 Ich möchte bestellen:\n📦 " + paket +
+        "\n\nBitte sendet mir die Zahlungsinfos (PayPal)."
+      );
+      window.open("https://wa.me/" + WHATSAPP_NUMMER + "?text=" + text, "_blank");
+    });
+  });
+
+  /* Reveal on scroll */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
 
 </body>
 </html>
